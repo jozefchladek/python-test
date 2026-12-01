@@ -15,7 +15,7 @@ file_put_contents($counterFile, (string) $count);
 
 header('Content-Type: text/plain; charset=utf-8');
 
-echo 'V4' . "\n";
+echo 'V5' . "\n";
 echo 'Im running on php version: ' . phpversion() . "\n";
 echo print_r($_ENV, true);
 echo "Hello from GHCR test image!\n";
