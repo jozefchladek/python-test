@@ -1,6 +1,7 @@
 #!/usr/bin/python
 
 import time
+import platform
 from flask import Flask
 app = Flask(__name__)
 
@@ -14,7 +15,7 @@ def elapsed():
 
 @app.route('/')
 def root():
-    return "Hello World (Python)! (up %s)\n" % elapsed()
+    return "Hello World (Python)! (up %s)\n" % elapsed() +  "\n" + 'Im running on version: ' + platform.python_version()
 
 if __name__ == "__main__":
     app.run(debug=True, host="0.0.0.0", port=8080)
