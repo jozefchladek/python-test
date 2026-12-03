@@ -15,9 +15,11 @@ def elapsed():
 
 @app.route('/')
 def root():
-    return "Hello World (Python)! (up %s)\n" % elapsed()
-    +  '<br>' + 'Im running on version: ' + platform.python_version()
-    + 'V1'
+    return (
+        f"Hello World (Python)! (up {elapsed()})<br>"
+        f"Im running on version: {platform.python_version()}<br>"
+        f"V1"
+    )
 
 if __name__ == "__main__":
     app.run(debug=True, host="0.0.0.0", port=8080)
