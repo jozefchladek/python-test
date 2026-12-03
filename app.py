@@ -18,7 +18,7 @@ def root():
     return (
         f"Hello World (Python)! (up {elapsed()})<br>"
         f"Im running on version: {platform.python_version()}<br>"
-        f"V1"
+        f"V2"
     )
 
 if __name__ == "__main__":
